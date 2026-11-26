@@ -1,6 +1,6 @@
 # Grip & Balance — Privacy Policy
 
-**Effective date:** 24 October 2026
+**Effective date:** 25 November 2026
 
 Grip & Balance is a strength and rehab training log for iPhone, iPad and
 Apple Watch. It is designed around a simple rule: **nothing leaves your device
@@ -112,6 +112,21 @@ way training data leaves your device.
 
 Rest-timer alerts are local notifications scheduled entirely on your device.
 No notification content is sent to any server.
+
+## Crash and performance reports (Diagnostics)
+
+iOS can hand an app reports about its own crashes, hangs and slowdowns
+(Apple's MetricKit). From version 2.7.0, Grip & Balance keeps these reports on
+your device for 30 days, in Settings ▸ About ▸ Diagnostics, protected like the
+app's other files. They describe the app's behaviour — never your workouts,
+notes or places. They are never sent anywhere automatically: a report leaves
+your device only if you tap *Share reports* and choose where it goes, and
+*Delete reports* removes them all.
+
+Separately, if you have turned on *Share with App Developers* in iOS Settings ▸
+Privacy & Security ▸ Analytics & Improvements, Apple passes crash logs and usage
+statistics for this app to us. That is Apple's setting and Apple's channel, not
+something the app sends, and you can turn it off there at any time.
 
 ## Data retention and deletion
 
